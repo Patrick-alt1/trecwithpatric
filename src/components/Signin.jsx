@@ -4,7 +4,7 @@ import axios from 'axios'
 const Signincomponent = () => {
   let navigate = useNavigate()
   // initialize the two states 
-  const [email, setEmail] = useState('patrick@gmail.com')
+  const [email, setEmail] = useState('Joedoe@gmail.com')
   const [password, setPassword] = useState('1234')
   // come up with 3 states of posting data 
   const [loading , setLoading] = useState('')
